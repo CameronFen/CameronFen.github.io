@@ -89,6 +89,10 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./home.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link active" href="./papers.html" aria-current="page"> 
 <span class="menu-text">Research Papers</span></a>
   </li>  
@@ -112,12 +116,15 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#papers" id="toc-papers" class="nav-link active" data-scroll-target="#papers">Papers</a>
+  <li><a href="#job-market-paper" id="toc-job-market-paper" class="nav-link active" data-scroll-target="#job-market-paper">Job Market Paper</a>
   <ul class="collapse">
-  <li><a href="#simulation-based-bayesian-inference-of-nonlinear-heterogeneous-agent-models-with-sequential-neural-posterior-estimation" id="toc-simulation-based-bayesian-inference-of-nonlinear-heterogeneous-agent-models-with-sequential-neural-posterior-estimation" class="nav-link" data-scroll-target="#simulation-based-bayesian-inference-of-nonlinear-heterogeneous-agent-models-with-sequential-neural-posterior-estimation">Simulation-Based Bayesian Inference of Nonlinear Heterogeneous-Agent Models with Sequential Neural Posterior Estimation</a>
+  <li><a href="#a-machine-learning-approach-to-simulation-based-mle-and-bayesian-estimation-of-heterogeneous-and-representative-agent-models" id="toc-a-machine-learning-approach-to-simulation-based-mle-and-bayesian-estimation-of-heterogeneous-and-representative-agent-models" class="nav-link" data-scroll-target="#a-machine-learning-approach-to-simulation-based-mle-and-bayesian-estimation-of-heterogeneous-and-representative-agent-models">A Machine Learning Approach to Simulation-Based MLE and Bayesian Estimation of Heterogeneous and Representative Agent Models</a>
   <ul class="collapse">
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References:</a></li>
   </ul></li>
+  </ul></li>
+  <li><a href="#other-papers" id="toc-other-papers" class="nav-link" data-scroll-target="#other-papers">Other Papers</a>
+  <ul class="collapse">
   <li><a href="#simulation-based-estimation-of-general-structural-network-models" id="toc-simulation-based-estimation-of-general-structural-network-models" class="nav-link" data-scroll-target="#simulation-based-estimation-of-general-structural-network-models">Simulation-Based Estimation of General Structural Network Models</a>
   <ul class="collapse">
   <li><a href="#references-1" id="toc-references-1" class="nav-link" data-scroll-target="#references-1">References:</a></li>
@@ -125,10 +132,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#us-gdp-forecasts-without-us-data-why-pooled-cross-country-data-improves-us-gdp-forecasting-and-pooled-data-without-the-us-improves-forecasts-even-more" id="toc-us-gdp-forecasts-without-us-data-why-pooled-cross-country-data-improves-us-gdp-forecasting-and-pooled-data-without-the-us-improves-forecasts-even-more" class="nav-link" data-scroll-target="#us-gdp-forecasts-without-us-data-why-pooled-cross-country-data-improves-us-gdp-forecasting-and-pooled-data-without-the-us-improves-forecasts-even-more">US GDP Forecasts Without US Data? Why Pooled Cross Country Data Improves US GDP Forecasting and Pooled Data Without The US Improves Forecasts Even More</a>
   <ul class="collapse">
   <li><a href="#references-2" id="toc-references-2" class="nav-link" data-scroll-target="#references-2">References:</a></li>
-  </ul></li>
-  <li><a href="#philosophical-progress-and-improvement-across-time" id="toc-philosophical-progress-and-improvement-across-time" class="nav-link" data-scroll-target="#philosophical-progress-and-improvement-across-time">Philosophical Progress and Improvement Across Time</a>
-  <ul class="collapse">
-  <li><a href="#references-3" id="toc-references-3" class="nav-link" data-scroll-target="#references-3">References:</a></li>
   </ul></li>
   </ul></li>
   </ul>
@@ -156,19 +159,22 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="papers" class="level1">
-<h1>Papers</h1>
-<section id="simulation-based-bayesian-inference-of-nonlinear-heterogeneous-agent-models-with-sequential-neural-posterior-estimation" class="level2">
-<h2 class="anchored" data-anchor-id="simulation-based-bayesian-inference-of-nonlinear-heterogeneous-agent-models-with-sequential-neural-posterior-estimation">Simulation-Based Bayesian Inference of Nonlinear Heterogeneous-Agent Models with Sequential Neural Posterior Estimation</h2>
-<p>This paper proposes a methodological improvement borrowed from the machine learning literature for the estimation of structural macroeconomic models in a Bayesian and MLE manner called models called Sequential Neural Posterior Estimation (SNPE). SNPE does not require evaluating the likelihood and in benchmark exercises, it attains posterior accuracy often exceeding state-of-the-art Markov Chain Monte Carlo with substantially fewer model evaluations, including on HANK and Smets–Wouters (2007) models. It can estimate medium/large scale and heterogeneous agent models with diffuse priors where MCMC does not effectively work. An empirical application illustrates Bayesian inference applied to a nonlinear heterogeneous-agent model using both aggregate time-series and cross-sectional micro data. A tutorial can be found <a href="https://bit.ly/3WKqWao">here</a></p>
+<section id="job-market-paper" class="level1">
+<h1>Job Market Paper</h1>
+<section id="a-machine-learning-approach-to-simulation-based-mle-and-bayesian-estimation-of-heterogeneous-and-representative-agent-models" class="level2">
+<h2 class="anchored" data-anchor-id="a-machine-learning-approach-to-simulation-based-mle-and-bayesian-estimation-of-heterogeneous-and-representative-agent-models">A Machine Learning Approach to Simulation-Based MLE and Bayesian Estimation of Heterogeneous and Representative Agent Models</h2>
+<p>This paper introduces a machine learning algorithm called Sequential Neural Posterior Estimation (SNPE) for estimating structural heterogeneous agent macroeconomic models. SNPE is a simulation-based algorithm that aims to approximate the joint distribution of parameters and simulated data. It then uses a conditional density estimator to obtain the posterior distribution. The algorithm offers several advantages, including the ability to handle any black box solution method, improved speed and accuracy compared to existing Bayesian algorithms, and statistically efficient simulation-based estimates. The algorithm outperforms Markov Chain Monte Carlo in estimating Bayesian posteriors for benchmark models such as Smets-Wouters (2007) and improves estimation speed for Heterogeneous Agent New Keynesian (HANK) models. An empirical application demonstrates the effectiveness of this technique in estimating a heterogeneous agent model using both aggregate time series and cross-sectional micro-data. A tutorial can be found at: <a href="https://shorturl.at/pMQ18" class="uri">https://shorturl.at/pMQ18</a></p>
 <section id="references" class="level3">
 <h3 class="anchored" data-anchor-id="references">References:</h3>
 <p><a href="dir/sbi_paper.pdf">Paper</a> <a href="dir/SNPE_final_Presentation.pptx">Slides</a></p>
 </section>
 </section>
+</section>
+<section id="other-papers" class="level1">
+<h1>Other Papers</h1>
 <section id="simulation-based-estimation-of-general-structural-network-models" class="level2">
 <h2 class="anchored" data-anchor-id="simulation-based-estimation-of-general-structural-network-models">Simulation-Based Estimation of General Structural Network Models</h2>
-<p>This paper presents a general-purpose framework for estimating structural network models like network formation models. This is a problem with limited solutions, but many applications. The approach adapts Sequential Neural Posterior Estimation (SNPE) to provide parameter estimates and uncertainty measures without evaluating a likelihood or requiring independent network observations, constraints that any general-purpose algorithm likely faces in this domain. The same approach can also recover parameters for types of models ranging from network formation to strategic games on networks to network diffusion. Applications to small-world and homophily models illustrate the method, while an evaluation across 105 models, using empirical and simulation data, demonstrates its broad applicability. In simulation-based recovery experiments, nominal 90% posterior intervals contain 88.7% of the generating parameter values. Empirical applications highlight both the method’s usefulness and the importance of checking model fit. The framework makes a wide range of network models accessible to empirical estimation, supporting analysis of the mechanisms underlying network structure and behavior.</p>
+<p>This paper addresses the issue of estimating structural graph/network models on data from a single graph/network. While there exist methods for estimating structural models on many independent and identically distributed (iid) graphs/networks (Banerjee et. al., 2013), there are limited general-purpose algorithms to fit structural models on a given single network. With most graphs/networks, the likelihood function is both intractable, and graphs/networks can’t easily be split into many iid components, so traditional methods like maximum likelihood and method of moments will not work. This study proposes an algorithm adapted from Deep Learning, dubbed Sequential Neural Posterior Estimation (SNPE), for network analysis. SNPE is a simulation-based estimator that can estimate likelihoods without a likelihood function and does not require a cross-section of iid samples. These two facts allow for general-purpose estimation of structural network/graph models. SNPE can recover calibrated parameter values that generate a ground truth graph/network from a structural model. Additionally, the algorithm is applied to estimate the homophily model (Bramoulle et. al.&nbsp;2012) on empirical data which was not attempted in the original paper. This study presents a promising algorithm for fitting structural models on a single network, opening avenues for future research in network estimation.</p>
 <section id="references-1" class="level3">
 <h3 class="anchored" data-anchor-id="references-1">References:</h3>
 <p><a href="dir/sbi_networks.pdf">Paper</a></p>
@@ -180,14 +186,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="references-2" class="level3">
 <h3 class="anchored" data-anchor-id="references-2">References:</h3>
 <p><a href="dir/GDP_forecasting.pdf">Paper</a> <a href="https://www.youtube.com/watch?v=uO9dgJ07QrQ">Video</a></p>
-</section>
-</section>
-<section id="philosophical-progress-and-improvement-across-time" class="level2">
-<h2 class="anchored" data-anchor-id="philosophical-progress-and-improvement-across-time">Philosophical Progress and Improvement Across Time</h2>
-<p>Despite common claims from inside and outside philosophy that there is no movement and progress in the field, with some even calling it and related areas “naval gazing”, I use natural language processing to show that the field behaves like it makes progress with texts consistently moving away from older content and continually move towards undiscovered areas. This trend is evident in both the analytical tradition and the continental tradition in almost equal amounts, which is surprising as the analytical tradition has a reputation of being more “scientific”. There is also evidence of increased specialization, which occurs in many scientific fields that are recognized as progressing, as specialization indicates pressure towards more nuanced extensions of previously discovered and agreed upon phenomenon. One can extend my analysis to analyze progress in other more qualitative fields as well.</p>
-<section id="references-3" class="level3">
-<h3 class="anchored" data-anchor-id="references-3">References:</h3>
-<p><a href="dir/Philosophy_Write_Up.pdf">Paper</a> <a href="dir/Philosophical-Progress-and-Improvement-Across-Time.pptx">Slides</a></p>
 
 
 </section>
